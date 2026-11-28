@@ -67,6 +67,6 @@ group :test do
   gem "minitest-mock"
 end
 
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 gem "sidekiq", "~> 8.1"
 gem "ruby-openai", "~> 8.0"
